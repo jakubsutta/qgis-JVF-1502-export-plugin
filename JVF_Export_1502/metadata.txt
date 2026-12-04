@@ -1,0 +1,18 @@
+[general]
+name=JVF Export 1.5.0.2
+description=Export vektorové vrstvy do JVF DTM 1.5.0.2 (TI a DI, vkládání nových objektů)
+about=Export prvků vrstvy do formátu JVF DTM 1.5.0.2 (změnové věty, ZaznamObjektuIns). Obsahuje 134 typů objektů TI a DI (fyzické objekty a ochranná pásma) vygenerovaných z oficiálních XSD ČÚZK. Formulář atributů je generovaný z modelu, hodnoty se kontrolují proti číselníkům a pamatují se pro příští export. Atributy lze převzít z polí vrstvy se stejným názvem.
+version=1.0.1
+qgisMinimumVersion=3.0
+author=Kubo
+email=
+homepage=https://github.com/jakubsutta/qgis-JVF-1502-export-plugin
+repository=https://github.com/jakubsutta/qgis-JVF-1502-export-plugin
+tracker=https://github.com/jakubsutta/qgis-JVF-1502-export-plugin/issues
+tags=JVF,DTM,ČÚZK,export,S-JTSK
+changelog=1.0.1 - lomové body, které po zaokrouhlení na 2 des. místa splynou, se zapíší jen jednou (DMVS: nulová úsečka linie)
+    1.0.0 - první verze
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
